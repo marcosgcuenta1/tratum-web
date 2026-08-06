@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transporte de viajeros para actividades deportivas — Tratum</title>
+  <meta name="description" content="Radar de licitaciones públicas de transporte para taxistas y pequeñas empresas: cuánto al mes, cuándo cierra y qué vehículos exige. Datos oficiales actualizados a diario.">
+  <meta property="og:site_name" content="Tratum">
+  <meta property="og:title" content="Tratum — Radar de licitaciones de transporte">
+  <meta property="og:description" content="Entérate a tiempo de los contratos públicos de transporte de tu zona: rutas escolares, mutuas, traslados. Cuánto al mes y cuándo cierra.">
+  <meta property="og:image" content="https://tratum.es/static/og.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#123c5f">
+  
+  <meta name="robots" content="noindex">
+  <style>html.bloqueado body > *:not(.puerta) { display: none !important; }
+         html.bloqueado .puerta { display: grid !important; }</style>
+  <script>(function(){try{
+    if (localStorage.getItem("tratum_codigo") !== "TRM-4927-ZK")
+      document.documentElement.classList.add("bloqueado");
+  }catch(e){}})();</script>
+  
+  <link rel="stylesheet" href="/static/estilo.css?v=1786004615">
+</head>
+<body>
+  
+  <div class="puerta">
+    <div class="puerta-caja">
+      <svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#123c5f"/><rect x="12" y="12" width="20" height="20" fill="#f5b301"/><rect x="32" y="32" width="20" height="20" fill="#f5b301"/><rect x="32" y="12" width="20" height="20" fill="#1b2733"/><rect x="12" y="32" width="20" height="20" fill="#1b2733"/></svg>
+      <h1>Tratum</h1>
+      <p>Versión de pruebas. Introduce el código de acceso que te han dado.</p>
+      <input id="codigo-acceso" type="text" inputmode="text" autocapitalize="characters"
+             autocomplete="off" placeholder="Código">
+      <button class="boton" id="abrir-puerta">Entrar</button>
+      <p class="puerta-error" hidden>Ese código no es. Revísalo.</p>
+    </div>
+  </div>
+  <script>(function(){
+    var puerta = document.querySelector(".puerta");
+    if (!document.documentElement.classList.contains("bloqueado")) { puerta.remove(); return; }
+    var input = document.getElementById("codigo-acceso");
+    var error = document.querySelector(".puerta-error");
+    function probar() {
+      if (input.value.trim().toUpperCase() === "TRM-4927-ZK") {
+        try { localStorage.setItem("tratum_codigo", "TRM-4927-ZK"); } catch (e) {}
+        document.documentElement.classList.remove("bloqueado");
+        puerta.remove();
+      } else { error.hidden = false; }
+    }
+    document.getElementById("abrir-puerta").addEventListener("click", probar);
+    input.addEventListener("keydown", function (e) { if (e.key === "Enter") probar(); });
+  })();</script>
+  
+  <header class="cabecera">
+    <div class="barra-superior">
+      <a class="marca" href="/">
+        <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#123c5f"/><rect x="12" y="12" width="20" height="20" fill="#f5b301"/><rect x="32" y="32" width="20" height="20" fill="#f5b301"/><rect x="32" y="12" width="20" height="20" fill="#1b2733"/><rect x="12" y="32" width="20" height="20" fill="#1b2733"/></svg>
+        <span>Tratum <small>Radar de licitaciones de transporte</small></span>
+      </a>
+      
+      
+    </div>
+    <nav>
+      <a href="/" >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H3l9-9 9 9h-2v8a1 1 0 0 1-1 1h-4v-6h-4v6H6a1 1 0 0 1-1-1z"/></svg>
+        <span>Hoy</span>
+      </a>
+      <a href="/abiertas" >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L4 14h6l-1 7 9-11h-6l1-7z"/></svg>
+        <span>Abiertas</span>
+      </a>
+      <a href="/renovaciones" >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M16 3v4M8 3v4M4 11h16"/></svg>
+        <span>Próximas</span>
+      </a>
+      <a href="/avisos" >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a5 5 0 0 1 5 5v3l2 3H5l2-3V8a5 5 0 0 1 5-5z"/><path d="M10 19a2 2 0 0 0 4 0"/></svg>
+        <span>Avisos</span>
+      </a>
+    </nav>
+  </header>
+  <main>
+    
+
+<article class="ficha">
+  <span class="fila-superior">
+    
+      <span class="badge badge-media">Ya adjudicada</span>
+    
+    
+    <span class="badge badge-apt-grupo" title="Estimación: harían falta ~3 vehículos. Juntándote con compañeros de tu parada podéis presentaros.">Entre 3 compañeros</span>
+    
+  </span>
+  <h1>Transporte de viajeros para actividades deportivas</h1>
+  <p class="organo">Junta de Gobierno del Ayuntamiento de Oviedo · <b>Oviedo</b></p>
+  
+
+  <div class="resumen-decision">
+    <div><span class="dato">≈ 12.712 €/mes</span>
+         <span class="etiqueta">305.085 € en total</span></div>
+    <div><span class="dato">ya vencido</span>
+         <span class="etiqueta">vence (24 nov 2018)</span></div>
+    <div><span class="dato">24 meses</span>
+         <span class="etiqueta">duración del contrato</span></div>
+  </div>
+
+  
+  <p><a class="boton" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=G02KScqSz5EQK2TEfXGy%2BA%3D%3D" target="_blank" rel="noopener">Ver expediente oficial ↗</a></p>
+  
+
+  
+  <aside class="analisis">
+    <h2>Análisis Tratum</h2>
+    <ul>
+      <li>La competencia aquí es mínima: este órgano recibe de media 1.5 ofertas por licitación. Quien se presenta, tiene opciones reales.</li><li>La baja ganadora media en este órgano ronda el 10%: esa es la referencia de precio para tu oferta.</li>
+    </ul>
+  </aside>
+  
+
+  
+  <aside class="sustos">
+    <h2>Sin sustos: lo que pedirán en la próxima</h2>
+    <p class="pista">Este contrato ya está dado, pero cuando se relicite te pedirán esto:</p>
+    <dl>
+      
+      <div><dt>Fianza</dt><dd>Si ganas. dejas una garantía del 5% (~15.254 €). No es un gasto: se te devuelve al terminar el contrato sin incidencias.</dd></div>
+      
+      <div><dt>Cobro</dt><dd>La Administración paga a 30 días de aprobar tu factura (60 como máximo legal). Cuenta con 1-2 meses de colchón al empezar.</dd></div>
+      
+      <div><dt>Papeles</dt><dd>Lo básico: certificado digital (FNMT, gratis); autorización de transporte (VT/VTC) en vigor; estar al corriente con Hacienda y la Seguridad Social.</dd></div>
+      
+      <div><dt>Presentación</dt><dd>Se presenta por internet en la Plataforma de Contratación (PLACSP), desde el enlace &#34;Ver expediente oficial&#34; de esta ficha. La primera vez cuesta; a partir de ahí, rutina.</dd></div>
+      
+    </dl>
+  </aside>
+  
+
+  
+
+  <details class="tecnicos">
+    <summary>Datos técnicos del expediente</summary>
+    <dl>
+      <div><dt>Expediente</dt><dd>CC2016/69</dd></div>
+      <div><dt>Estado</dt><dd>Resuelta — ya adjudicada</dd></div>
+      <div><dt>CPV</dt><dd>60100000</dd></div>
+      
+      <div><dt>Zona (NUTS)</dt><dd>ES</dd></div>
+    </dl>
+  </details>
+</article>
+
+
+<section class="historial">
+  <h2>Qué ha adjudicado antes este órgano</h2>
+  <table>
+    <thead><tr><th>Fecha</th><th>Objeto</th><th>Ganador</th><th>Importe</th><th>Ofertas</th></tr></thead>
+    <tbody>
+    
+      <tr>
+        <td data-etiqueta="Fecha">30 ene 2025</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/47904">Servicios de transporte del parvulario de Ventanielles (3 lotes)</a></td>
+        <td data-etiqueta="Ganador">AUTOS JANO, S.L</td>
+        <td data-etiqueta="Importe">7.430 €</td>
+        <td data-etiqueta="Ofertas">1</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">23 ene 2025</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/33633">Servicio de transporte para actividades complementarias de educación</a></td>
+        <td data-etiqueta="Ganador">—</td>
+        <td data-etiqueta="Importe">no publicado</td>
+        <td data-etiqueta="Ofertas">—</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">19 dic 2024</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/59338">Servicios de producción de la Cabalgata de Reyes 2025</a></td>
+        <td data-etiqueta="Ganador">VALLAS Y CIERRES ASTURIAS, S.L.</td>
+        <td data-etiqueta="Importe">9.360 €</td>
+        <td data-etiqueta="Ofertas">1</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">19 may 2022</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/46540">Servicio de transporte con acompañamiento del alumnado del parvulario de Ventani</a></td>
+        <td data-etiqueta="Ganador">CURIN BUS S.L.</td>
+        <td data-etiqueta="Importe">12.031 €</td>
+        <td data-etiqueta="Ofertas">1</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">11 nov 2021</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/32538">Servicio de transporte en autobús para la realización de actividades complementa</a></td>
+        <td data-etiqueta="Ganador">ROTRATOUR SL</td>
+        <td data-etiqueta="Importe">no publicado</td>
+        <td data-etiqueta="Ofertas">3</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">26 ago 2021</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/52733">Servicio de transporte de viajeros para las actividades deportivas municipales</a></td>
+        <td data-etiqueta="Ganador">AUTOMOVILES LUARCA, S.A.</td>
+        <td data-etiqueta="Importe">305.065 €</td>
+        <td data-etiqueta="Ofertas">3</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">8 ago 2019</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/45679">Servicio de transporte y acompañamiento del alumnado del parvulario de Ventaniel</a></td>
+        <td data-etiqueta="Ganador">CURIN BUS S.L.</td>
+        <td data-etiqueta="Importe">no publicado</td>
+        <td data-etiqueta="Ofertas">3</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">27 oct 2017</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/35447">Servicio de transporte escolar para participar en actividades educativas de la c</a></td>
+        <td data-etiqueta="Ganador">UTE AUTOCARES MARIANO S.L-ROTROATOUR S.L</td>
+        <td data-etiqueta="Importe">39.404 €</td>
+        <td data-etiqueta="Ofertas">2</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">5 abr 2017</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/55501">servicio de transporte de viajeros para las actividades deportivas</a></td>
+        <td data-etiqueta="Ganador">AUTOMÓVILES LUARCA S.A.U</td>
+        <td data-etiqueta="Importe">152.542 €</td>
+        <td data-etiqueta="Ofertas">1</td>
+      </tr>
+    
+    </tbody>
+  </table>
+</section>
+
+
+
+  </main>
+  <footer>
+    <p>Datos oficiales de la <a href="https://contrataciondelestado.es" target="_blank" rel="noopener">Plataforma
+       de Contratación del Sector Público</a>, actualizados cada mañana.</p>
+    <p>Tratum resume; el documento que vale es el pliego oficial. Compruébalo siempre antes de ofertar.</p>
+    <p><a href="/acerca">Quiénes somos</a> · <a href="/acerca#legal">Aviso legal y privacidad</a> ·
+       <a href="mailto:hola@tratum.es">hola@tratum.es</a></p>
+  </footer>
+  
+  <script src="/static/filtro.js?v=1786004615" defer></script>
+  <script src="/static/analitica.js?v=1786004615" defer></script>
+  <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avisos — Tratum</title>
+  <meta name="description" content="Radar de licitaciones públicas de transporte para taxistas y pequeñas empresas: cuánto al mes, cuándo cierra y qué vehículos exige. Datos oficiales actualizados a diario.">
+  <meta property="og:site_name" content="Tratum">
+  <meta property="og:title" content="Tratum — Radar de licitaciones de transporte">
+  <meta property="og:description" content="Entérate a tiempo de los contratos públicos de transporte de tu zona: rutas escolares, mutuas, traslados. Cuánto al mes y cuándo cierra.">
+  <meta property="og:image" content="https://tratum.es/static/og.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#123c5f">
+  
+  <meta name="robots" content="noindex">
+  <style>html.bloqueado body > *:not(.puerta) { display: none !important; }
+         html.bloqueado .puerta { display: grid !important; }</style>
+  <script>(function(){try{
+    if (localStorage.getItem("tratum_codigo") !== "TRM-4927-ZK")
+      document.documentElement.classList.add("bloqueado");
+  }catch(e){}})();</script>
+  
+  <link rel="stylesheet" href="/static/estilo.css?v=1786004615">
+</head>
+<body>
+  
+  <div class="puerta">
+    <div class="puerta-caja">
+      <svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#123c5f"/><rect x="12" y="12" width="20" height="20" fill="#f5b301"/><rect x="32" y="32" width="20" height="20" fill="#f5b301"/><rect x="32" y="12" width="20" height="20" fill="#1b2733"/><rect x="12" y="32" width="20" height="20" fill="#1b2733"/></svg>
+      <h1>Tratum</h1>
+      <p>Versión de pruebas. Introduce el código de acceso que te han dado.</p>
+      <input id="codigo-acceso" type="text" inputmode="text" autocapitalize="characters"
+             autocomplete="off" placeholder="Código">
+      <button class="boton" id="abrir-puerta">Entrar</button>
+      <p class="puerta-error" hidden>Ese código no es. Revísalo.</p>
+    </div>
+  </div>
+  <script>(function(){
+    var puerta = document.querySelector(".puerta");
+    if (!document.documentElement.classList.contains("bloqueado")) { puerta.remove(); return; }
+    var input = document.getElementById("codigo-acceso");
+    var error = document.querySelector(".puerta-error");
+    function probar() {
+      if (input.value.trim().toUpperCase() === "TRM-4927-ZK") {
+        try { localStorage.setItem("tratum_codigo", "TRM-4927-ZK"); } catch (e) {}
+        document.documentElement.classList.remove("bloqueado");
+        puerta.remove();
+      } else { error.hidden = false; }
+    }
+    document.getElementById("abrir-puerta").addEventListener("click", probar);
+    input.addEventListener("keydown", function (e) { if (e.key === "Enter") probar(); });
+  })();</script>
+  
+  <header class="cabecera">
+    <div class="barra-superior">
+      <a class="marca" href="/">
+        <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#123c5f"/><rect x="12" y="12" width="20" height="20" fill="#f5b301"/><rect x="32" y="32" width="20" height="20" fill="#f5b301"/><rect x="32" y="12" width="20" height="20" fill="#1b2733"/><rect x="12" y="32" width="20" height="20" fill="#1b2733"/></svg>
+        <span>Tratum <small>Radar de licitaciones de transporte</small></span>
+      </a>
+      
+      
+    </div>
+    <nav>
+      <a href="/" >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H3l9-9 9 9h-2v8a1 1 0 0 1-1 1h-4v-6h-4v6H6a1 1 0 0 1-1-1z"/></svg>
+        <span>Hoy</span>
+      </a>
+      <a href="/abiertas" >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L4 14h6l-1 7 9-11h-6l1-7z"/></svg>
+        <span>Abiertas</span>
+      </a>
+      <a href="/renovaciones" >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M16 3v4M8 3v4M4 11h16"/></svg>
+        <span>Próximas</span>
+      </a>
+      <a href="/avisos" class="activo">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a5 5 0 0 1 5 5v3l2 3H5l2-3V8a5 5 0 0 1 5-5z"/><path d="M10 19a2 2 0 0 0 4 0"/></svg>
+        <span>Avisos</span>
+      </a>
+    </nav>
+  </header>
+  <main>
+    
+<article class="ficha avisos-pagina">
+  <h1>Que Tratum te avise</h1>
+  <p class="entradilla">Tú a lo tuyo, al volante. Cuando salga una licitación que encaje
+     contigo — tu zona, tu tipo de trabajo, tu vehículo — <strong>te avisamos nosotros</strong>.</p>
+
+  <ul class="lista-valor">
+    <li><strong>Aviso al momento</strong> cuando se publique un concurso que puedas hacer con tu coche.</li>
+    <li><strong>Aviso con antelación</strong> cuando un contrato de tu zona esté a punto de volver a salir.</li>
+    <li><strong>Aviso de las desiertas</strong>: concursos donde no se presentó nadie y la puerta está abierta.</li>
+  </ul>
+
+  
+  <div class="sustos">
+    <h2>Apúntate y te avisamos</h2>
+    <p class="pista">Los avisos al móvil están a punto de estrenarse. Déjanos tu correo
+       y serás de los primeros — sin spam, solo licitaciones.</p>
+    <form name="avisos" method="POST" action="/avisos/gracias" data-netlify="true"
+          netlify-honeypot="bot-field" class="form-acceso">
+      <input type="hidden" name="form-name" value="avisos">
+      <p hidden><label>No rellenes esto: <input name="bot-field"></label></p>
+      <label class="campo">Tu correo
+        <input type="email" name="email" required placeholder="tucorreo@ejemplo.com" autocomplete="email">
+      </label>
+      <label class="campo">Tu zona (opcional)
+        
+<select name="provincia" aria-label="Zona">
+  <option value="">Toda España</option>
+  
+    
+    <optgroup label="Andalucía">
+      <option value="Andalucía" data-terminos="Andalucía|Almería|Cádiz|Córdoba|Granada|Huelva|Jaén|Málaga|Sevilla|ES61" >Andalucía (toda)</option>
+      
+      <option value="Almería" data-terminos="Almería|ES611" >Almería</option>
+      
+      <option value="Cádiz" data-terminos="Cádiz|ES612" >Cádiz</option>
+      
+      <option value="Córdoba" data-terminos="Córdoba|ES613" >Córdoba</option>
+      
+      <option value="Granada" data-terminos="Granada|ES614" >Granada</option>
+      
+      <option value="Huelva" data-terminos="Huelva|ES615" >Huelva</option>
+      
+      <option value="Jaén" data-terminos="Jaén|ES616" >Jaén</option>
+      
+      <option value="Málaga" data-terminos="Málaga|ES617" >Málaga</option>
+      
+      <option value="Sevilla" data-terminos="Sevilla|ES618" >Sevilla</option>
+      
+    </optgroup>
+    
+  
+    
+    <optgroup label="Aragón">
+      <option value="Aragón" data-terminos="Aragón|Huesca|Teruel|Zaragoza|ES24" >Aragón (toda)</option>
+      
+      <option value="Huesca" data-terminos="Huesca|ES241" >Huesca</option>
+      
+      <option value="Teruel" data-terminos="Teruel|ES242" >Teruel</option>
+      
+      <option value="Zaragoza" data-terminos="Zaragoza|ES243" >Zaragoza</option>
+      
+    </optgroup>
+    
+  
+    
+    <option value="Asturias" data-terminos="Asturias|ES12" >Asturias</option>
+    
+  
+    
+    <option value="Cantabria" data-terminos="Cantabria|ES13" >Cantabria</option>
+    
+  
+    
+    <optgroup label="Castilla-La Mancha">
+      <option value="Castilla-La Mancha" data-terminos="Castilla-La Mancha|Albacete|Ciudad Real|Cuenca|Guadalajara|Toledo|ES42" >Castilla-La Mancha (toda)</option>
+      
+      <option value="Albacete" data-terminos="Albacete|ES421" >Albacete</option>
+      
+      <option value="Ciudad Real" data-terminos="Ciudad Real|ES422" >Ciudad Real</option>
+      
+      <option value="Cuenca" data-terminos="Cuenca|ES423" >Cuenca</option>
+      
+      <option value="Guadalajara" data-terminos="Guadalajara|ES424" >Guadalajara</option>
+      
+      <option value="Toledo" data-terminos="Toledo|ES425" >Toledo</option>
+      
+    </optgroup>
+    
+  
+    
+    <optgroup label="Castilla y León">
+      <option value="Castilla y León" data-terminos="Castilla y León|Ávila|Burgos|León|Palencia|Salamanca|Segovia|Soria|Valladolid|Zamora|ES41" >Castilla y León (toda)</option>
+      
+      <option value="Ávila" data-terminos="Ávila|ES411" >Ávila</option>
+      
+      <option value="Burgos" data-terminos="Burgos|ES412" >Burgos</option>
+      
+      <option value="León" data-terminos="León|ES413" >León</option>
+      
+      <option value="Palencia" data-terminos="Palencia|ES414" >Palencia</option>
+      
+      <option value="Salamanca" data-terminos="Salamanca|ES415" >Salamanca</option>
+      
+      <option value="Segovia" data-terminos="Segovia|ES416" >Segovia</option>
+      
+      <option value="Soria" data-terminos="Soria|ES417" >Soria</option>
+      
+      <option value="Valladolid" data-terminos="Valladolid|ES418" >Valladolid</option>
+      
+      <option value="Zamora" data-terminos="Zamora|ES419" >Zamora</option>
+      
+    </optgroup>
+    
+  
+    
+    <optgroup label="Cataluña">
+      <option value="Cataluña" data-terminos="Cataluña|Barcelona|Gerona|Lérida|Tarragona|ES51|Girona|Lleida" >Cataluña (toda)</option>
+      
+      <option value="Barcelona" data-terminos="Barcelona|ES511" >Barcelona</option>
+      
+      <option value="Gerona" data-terminos="Gerona|Girona|ES512" >Gerona</option>
+      
+      <option value="Lérida" data-terminos="Lérida|Lleida|ES513" >Lérida</option>
+      
+      <option value="Tarragona" data-terminos="Tarragona|ES514" >Tarragona</option>
+      
+    </optgroup>
+    
+  
+    
+    <optgroup label="Comunidad Valenciana">
+      <option value="Comunidad Valenciana" data-terminos="Comunidad Valenciana|Alicante|Castellón|Valencia|ES52|Alacant|Castelló|València" >Comunidad Valenciana (toda)</option>
+      
+      <option value="Alicante" data-terminos="Alicante|Alacant|ES521" >Alicante</option>
+      
+      <option value="Castellón" data-terminos="Castellón|Castelló|ES522" >Castellón</option>
+      
+      <option value="Valencia" data-terminos="Valencia|València|ES523" >Valencia</option>
+      
+    </optgroup>
+    
+  
+    
+    <optgroup label="Extremadura">
+      <option value="Extremadura" data-terminos="Extremadura|Badajoz|Cáceres|ES43" >Extremadura (toda)</option>
+      
+      <option value="Badajoz" data-terminos="Badajoz|ES431" >Badajoz</option>
+      
+      <option value="Cáceres" data-terminos="Cáceres|ES432" >Cáceres</option>
+      
+    </optgroup>
+    
+  
+    
+    <optgroup label="Galicia">
+      <option value="Galicia" data-terminos="Galicia|La Coruña|Lugo|Orense|Pontevedra|ES11|A Coruña|Ourense" >Galicia (toda)</option>
+      
+      <option value="La Coruña" data-terminos="La Coruña|A Coruña|ES111" >La Coruña</option>
+      
+      <option value="Lugo" data-terminos="Lugo|ES112" >Lugo</option>
+      
+      <option value="Orense" data-terminos="Orense|Ourense|ES113" >Orense</option>
+      
+      <option value="Pontevedra" data-terminos="Pontevedra|ES114" >Pontevedra</option>
+      
+    </optgroup>
+    
+  
+    
+    <option value="Islas Baleares" data-terminos="Islas Baleares|ES53|Illes Balears|Mallorca" >Islas Baleares</option>
+    
+  
+    
+    <optgroup label="Canarias">
+      <option value="Canarias" data-terminos="Canarias|Las Palmas|Santa Cruz de Tenerife|ES70" >Canarias (toda)</option>
+      
+      <option value="Las Palmas" data-terminos="Las Palmas" >Las Palmas</option>
+      
+      <option value="Santa Cruz de Tenerife" data-terminos="Santa Cruz de Tenerife" >Santa Cruz de Tenerife</option>
+      
+    </optgroup>
+    
+  
+    
+    <option value="La Rioja" data-terminos="La Rioja|ES23" >La Rioja</option>
+    
+  
+    
+    <option value="Madrid" data-terminos="Madrid|ES30" >Madrid</option>
+    
+  
+    
+    <option value="Murcia" data-terminos="Murcia|ES62" >Murcia</option>
+    
+  
+    
+    <option value="Navarra" data-terminos="Navarra|ES22|Nafarroa" >Navarra</option>
+    
+  
+    
+    <optgroup label="País Vasco">
+      <option value="País Vasco" data-terminos="País Vasco|Álava|Guipúzcoa|Vizcaya|ES21|Araba|Gipuzkoa|Bizkaia" >País Vasco (toda)</option>
+      
+      <option value="Álava" data-terminos="Álava|Araba|ES211" >Álava</option>
+      
+      <option value="Guipúzcoa" data-terminos="Guipúzcoa|Gipuzkoa|ES212" >Guipúzcoa</option>
+      
+      <option value="Vizcaya" data-terminos="Vizcaya|Bizkaia|ES213" >Vizcaya</option>
+      
+    </optgroup>
+    
+  
+    
+    <option value="Ceuta" data-terminos="Ceuta|ES63" >Ceuta</option>
+    
+  
+    
+    <option value="Melilla" data-terminos="Melilla|ES64" >Melilla</option>
+    
+  
+</select>
+
+      </label>
+      <button class="boton" type="submit">Avisadme</button>
+    </form>
+  </div>
+  
+</article>
+
+  </main>
+  <footer>
+    <p>Datos oficiales de la <a href="https://contrataciondelestado.es" target="_blank" rel="noopener">Plataforma
+       de Contratación del Sector Público</a>, actualizados cada mañana.</p>
+    <p>Tratum resume; el documento que vale es el pliego oficial. Compruébalo siempre antes de ofertar.</p>
+    <p><a href="/acerca">Quiénes somos</a> · <a href="/acerca#legal">Aviso legal y privacidad</a> ·
+       <a href="mailto:hola@tratum.es">hola@tratum.es</a></p>
+  </footer>
+  
+  <script src="/static/filtro.js?v=1786004615" defer></script>
+  <script src="/static/analitica.js?v=1786004615" defer></script>
+  <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(function(){});}</script>
+</body>
+</html>

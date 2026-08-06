@@ -1,0 +1,13 @@
+{
+  "name": "Tratum — Radar de licitaciones de transporte",
+  "short_name": "Tratum",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#123c5f",
+  "theme_color": "#123c5f",
+  "lang": "es",
+  "icons": [
+    { "src": "/static/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

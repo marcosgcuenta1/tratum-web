@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contratación contratación del servicio de transporte no sani — Tratum</title>
+  <meta name="description" content="Radar de licitaciones públicas de transporte para taxistas y pequeñas empresas: cuánto al mes, cuándo cierra y qué vehículos exige. Datos oficiales actualizados a diario.">
+  <meta property="og:site_name" content="Tratum">
+  <meta property="og:title" content="Tratum — Radar de licitaciones de transporte">
+  <meta property="og:description" content="Entérate a tiempo de los contratos públicos de transporte de tu zona: rutas escolares, mutuas, traslados. Cuánto al mes y cuándo cierra.">
+  <meta property="og:image" content="https://tratum.es/static/og.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#123c5f">
+  
+  <meta name="robots" content="noindex">
+  <style>html.bloqueado body > *:not(.puerta) { display: none !important; }
+         html.bloqueado .puerta { display: grid !important; }</style>
+  <script>(function(){try{
+    if (localStorage.getItem("tratum_codigo") !== "TRM-4927-ZK")
+      document.documentElement.classList.add("bloqueado");
+  }catch(e){}})();</script>
+  
+  <link rel="stylesheet" href="/static/estilo.css?v=1786004615">
+</head>
+<body>
+  
+  <div class="puerta">
+    <div class="puerta-caja">
+      <svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#123c5f"/><rect x="12" y="12" width="20" height="20" fill="#f5b301"/><rect x="32" y="32" width="20" height="20" fill="#f5b301"/><rect x="32" y="12" width="20" height="20" fill="#1b2733"/><rect x="12" y="32" width="20" height="20" fill="#1b2733"/></svg>
+      <h1>Tratum</h1>
+      <p>Versión de pruebas. Introduce el código de acceso que te han dado.</p>
+      <input id="codigo-acceso" type="text" inputmode="text" autocapitalize="characters"
+             autocomplete="off" placeholder="Código">
+      <button class="boton" id="abrir-puerta">Entrar</button>
+      <p class="puerta-error" hidden>Ese código no es. Revísalo.</p>
+    </div>
+  </div>
+  <script>(function(){
+    var puerta = document.querySelector(".puerta");
+    if (!document.documentElement.classList.contains("bloqueado")) { puerta.remove(); return; }
+    var input = document.getElementById("codigo-acceso");
+    var error = document.querySelector(".puerta-error");
+    function probar() {
+      if (input.value.trim().toUpperCase() === "TRM-4927-ZK") {
+        try { localStorage.setItem("tratum_codigo", "TRM-4927-ZK"); } catch (e) {}
+        document.documentElement.classList.remove("bloqueado");
+        puerta.remove();
+      } else { error.hidden = false; }
+    }
+    document.getElementById("abrir-puerta").addEventListener("click", probar);
+    input.addEventListener("keydown", function (e) { if (e.key === "Enter") probar(); });
+  })();</script>
+  
+  <header class="cabecera">
+    <div class="barra-superior">
+      <a class="marca" href="/">
+        <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#123c5f"/><rect x="12" y="12" width="20" height="20" fill="#f5b301"/><rect x="32" y="32" width="20" height="20" fill="#f5b301"/><rect x="32" y="12" width="20" height="20" fill="#1b2733"/><rect x="12" y="32" width="20" height="20" fill="#1b2733"/></svg>
+        <span>Tratum <small>Radar de licitaciones de transporte</small></span>
+      </a>
+      
+      
+    </div>
+    <nav>
+      <a href="/" >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H3l9-9 9 9h-2v8a1 1 0 0 1-1 1h-4v-6h-4v6H6a1 1 0 0 1-1-1z"/></svg>
+        <span>Hoy</span>
+      </a>
+      <a href="/abiertas" >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L4 14h6l-1 7 9-11h-6l1-7z"/></svg>
+        <span>Abiertas</span>
+      </a>
+      <a href="/renovaciones" >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M16 3v4M8 3v4M4 11h16"/></svg>
+        <span>Próximas</span>
+      </a>
+      <a href="/avisos" >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a5 5 0 0 1 5 5v3l2 3H5l2-3V8a5 5 0 0 1 5-5z"/><path d="M10 19a2 2 0 0 0 4 0"/></svg>
+        <span>Avisos</span>
+      </a>
+    </nav>
+  </header>
+  <main>
+    
+
+<article class="ficha">
+  <span class="fila-superior">
+    
+      <span class="badge badge-media">Ya adjudicada</span>
+    
+    
+    <span class="badge badge-apt-flota" title="Estimación: ~15 vehículos. Pensado para empresas; si lo gana una, puede subcontratar taxis de la zona.">Perfil de flota</span>
+    
+  </span>
+  <h1>Contratación contratación del servicio de transporte no sanitario de trabajadores protegidos de FRATERNIDAD-MUPRESPA, en la provincia de Badajoz.</h1>
+  <p class="organo">Gerencia de Fraternidad Muprespa - Mútua Colaboradora con la Seguridad Social nº 275 · <b>Madrid</b></p>
+  
+
+  <div class="resumen-decision">
+    <div><span class="dato">≈ 66.300 €/mes</span>
+         <span class="etiqueta">795.600 € en total</span></div>
+    <div><span class="dato">ya vencido</span>
+         <span class="etiqueta">vence (2 abr 2026)</span></div>
+    <div><span class="dato">12 meses</span>
+         <span class="etiqueta">duración del contrato</span></div>
+  </div>
+
+  
+  <p><a class="boton" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=K0lOs9%2BursgQyBAnWzHfCg%3D%3D" target="_blank" rel="noopener">Ver expediente oficial ↗</a></p>
+  
+
+  
+  <aside class="analisis">
+    <h2>Análisis Tratum</h2>
+    <ul>
+      <li>Se adjudicó un 0% por debajo del presupuesto (795.600 € sobre 795.600 €).</li><li>Competencia moderada: 2.1 ofertas de media en este órgano.</li><li>La baja ganadora media en este órgano ronda el 10%: esa es la referencia de precio para tu oferta.</li>
+    </ul>
+  </aside>
+  
+
+  
+  <aside class="sustos">
+    <h2>Sin sustos: lo que pedirán en la próxima</h2>
+    <p class="pista">Este contrato ya está dado, pero cuando se relicite te pedirán esto:</p>
+    <dl>
+      
+      <div><dt>Fianza</dt><dd>Si ganas. dejas una garantía del 5% (~39.780 €). No es un gasto: se te devuelve al terminar el contrato sin incidencias.</dd></div>
+      
+      <div><dt>Cobro</dt><dd>La Administración paga a 30 días de aprobar tu factura (60 como máximo legal). Cuenta con 1-2 meses de colchón al empezar.</dd></div>
+      
+      <div><dt>Papeles</dt><dd>Lo básico: certificado digital (FNMT, gratis); autorización de transporte (VT/VTC) en vigor; estar al corriente con Hacienda y la Seguridad Social.</dd></div>
+      
+      <div><dt>Presentación</dt><dd>Se presenta por internet en la Plataforma de Contratación (PLACSP), desde el enlace &#34;Ver expediente oficial&#34; de esta ficha. La primera vez cuesta; a partir de ahí, rutina.</dd></div>
+      
+    </dl>
+  </aside>
+  
+
+  
+  <aside class="subcontrata">
+    <h2>¿Llegaste tarde?</h2>
+    <p>Este contrato lo tiene <strong>Celering Travel S.L.</strong>. Las empresas
+       adjudicatarias a menudo <strong>subcontratan taxis de la zona</strong> para cubrir
+       los servicios: localízala y ofrécete.
+       <a href="https://www.google.com/search?q=Celering%20Travel%20S.L.+contacto+teléfono"
+          target="_blank" rel="noopener">Buscar contacto ↗</a></p>
+  </aside>
+  
+
+  <details class="tecnicos">
+    <summary>Datos técnicos del expediente</summary>
+    <dl>
+      <div><dt>Expediente</dt><dd>PIC2025_31932</dd></div>
+      <div><dt>Estado</dt><dd>Resuelta — ya adjudicada</dd></div>
+      <div><dt>CPV</dt><dd>60120000</dd></div>
+      
+      <div><dt>Adjudicatario</dt><dd>Celering Travel S.L.</dd></div>
+      <div><dt>Importe adjudicación</dt><dd>795.600 €</dd></div>
+      <div><dt>Ofertas recibidas</dt><dd>3</dd></div>
+      <div><dt>Fecha adjudicación</dt><dd>3 abr 2025</dd></div>
+      
+      <div><dt>Zona (NUTS)</dt><dd>ES431</dd></div>
+    </dl>
+  </details>
+</article>
+
+
+<section class="historial">
+  <h2>Qué ha adjudicado antes este órgano</h2>
+  <table>
+    <thead><tr><th>Fecha</th><th>Objeto</th><th>Ganador</th><th>Importe</th><th>Ofertas</th></tr></thead>
+    <tbody>
+    
+      <tr>
+        <td data-etiqueta="Fecha">20 jul 2026</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/55390">Contratación del servicio de transporte no sanitario de trabajadores protegidos </a></td>
+        <td data-etiqueta="Ganador">Celering Travel S.L.</td>
+        <td data-etiqueta="Importe">no publicado</td>
+        <td data-etiqueta="Ofertas">3</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">23 jun 2026</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/62291">Contratación del servicio de transporte no sanitario de trabajadores protegidos </a></td>
+        <td data-etiqueta="Ganador">MORAN GRUPO EMPRESARIAL, SL</td>
+        <td data-etiqueta="Importe">277.200 €</td>
+        <td data-etiqueta="Ofertas">2</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">8 jun 2026</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/62445">Contratación del servicio de transporte no sanitario de trabajadores protegidos </a></td>
+        <td data-etiqueta="Ganador">Visualthink labs S.L.</td>
+        <td data-etiqueta="Importe">no publicado</td>
+        <td data-etiqueta="Ofertas">2</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">23 sep 2025</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/56806">Contratación del servicio de transporte no sanitario de trabajadores protegidos </a></td>
+        <td data-etiqueta="Ganador">—</td>
+        <td data-etiqueta="Importe">no publicado</td>
+        <td data-etiqueta="Ofertas">—</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">17 mar 2025</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/52270">Contratación del servicio de transporte no sanitario de trabajadores protegidos </a></td>
+        <td data-etiqueta="Ganador">UNION DE TAXISTAS DEL AREA DE ALICANTE SLU</td>
+        <td data-etiqueta="Importe">1,4 M€</td>
+        <td data-etiqueta="Ofertas">1</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">11 mar 2025</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/38501">Contratación del servicio de mensajería para los centros de trabajo de FRATERNID</a></td>
+        <td data-etiqueta="Ganador">GESTIÓN TRANSPORTES Y DISTRIBUCIÓN MENSAJEROS, S.L.</td>
+        <td data-etiqueta="Importe">90.000 €</td>
+        <td data-etiqueta="Ofertas">4</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">3 feb 2025</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/38499">Contratación del servicio de transporte no sanitario de trabajadores protegidos </a></td>
+        <td data-etiqueta="Ganador">Radio Taxi Gasteiz S.A.</td>
+        <td data-etiqueta="Importe">25.000 €</td>
+        <td data-etiqueta="Ofertas">1</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">14 ene 2025</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/60387">Contratación del servicio de transporte no sanitario de trabajadores protegidos </a></td>
+        <td data-etiqueta="Ganador">—</td>
+        <td data-etiqueta="Importe">no publicado</td>
+        <td data-etiqueta="Ofertas">—</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">19 ago 2024</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/40588">Contratación del servicio de transporte no sanitario de trabajadores protegidos </a></td>
+        <td data-etiqueta="Ganador">Celering Travel S.L.</td>
+        <td data-etiqueta="Importe">900.000 €</td>
+        <td data-etiqueta="Ofertas">1</td>
+      </tr>
+    
+      <tr>
+        <td data-etiqueta="Fecha">20 feb 2024</td>
+        <td data-etiqueta="Objeto"><a href="/licitacion/54471">Contratación del servicio de transporte no sanitario de trabajadores protegidos </a></td>
+        <td data-etiqueta="Ganador">Celering Travel S.L.</td>
+        <td data-etiqueta="Importe">870.000 €</td>
+        <td data-etiqueta="Ofertas">2</td>
+      </tr>
+    
+    </tbody>
+  </table>
+</section>
+
+
+
+  </main>
+  <footer>
+    <p>Datos oficiales de la <a href="https://contrataciondelestado.es" target="_blank" rel="noopener">Plataforma
+       de Contratación del Sector Público</a>, actualizados cada mañana.</p>
+    <p>Tratum resume; el documento que vale es el pliego oficial. Compruébalo siempre antes de ofertar.</p>
+    <p><a href="/acerca">Quiénes somos</a> · <a href="/acerca#legal">Aviso legal y privacidad</a> ·
+       <a href="mailto:hola@tratum.es">hola@tratum.es</a></p>
+  </footer>
+  
+  <script src="/static/filtro.js?v=1786004615" defer></script>
+  <script src="/static/analitica.js?v=1786004615" defer></script>
+  <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(function(){});}</script>
+</body>
+</html>

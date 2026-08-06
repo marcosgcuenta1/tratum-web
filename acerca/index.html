@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiénes somos — Tratum</title>
+  <meta name="description" content="Radar de licitaciones públicas de transporte para taxistas y pequeñas empresas: cuánto al mes, cuándo cierra y qué vehículos exige. Datos oficiales actualizados a diario.">
+  <meta property="og:site_name" content="Tratum">
+  <meta property="og:title" content="Tratum — Radar de licitaciones de transporte">
+  <meta property="og:description" content="Entérate a tiempo de los contratos públicos de transporte de tu zona: rutas escolares, mutuas, traslados. Cuánto al mes y cuándo cierra.">
+  <meta property="og:image" content="https://tratum.es/static/og.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#123c5f">
+  
+  <meta name="robots" content="noindex">
+  <style>html.bloqueado body > *:not(.puerta) { display: none !important; }
+         html.bloqueado .puerta { display: grid !important; }</style>
+  <script>(function(){try{
+    if (localStorage.getItem("tratum_codigo") !== "TRM-4927-ZK")
+      document.documentElement.classList.add("bloqueado");
+  }catch(e){}})();</script>
+  
+  <link rel="stylesheet" href="/static/estilo.css?v=1786004615">
+</head>
+<body>
+  
+  <div class="puerta">
+    <div class="puerta-caja">
+      <svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#123c5f"/><rect x="12" y="12" width="20" height="20" fill="#f5b301"/><rect x="32" y="32" width="20" height="20" fill="#f5b301"/><rect x="32" y="12" width="20" height="20" fill="#1b2733"/><rect x="12" y="32" width="20" height="20" fill="#1b2733"/></svg>
+      <h1>Tratum</h1>
+      <p>Versión de pruebas. Introduce el código de acceso que te han dado.</p>
+      <input id="codigo-acceso" type="text" inputmode="text" autocapitalize="characters"
+             autocomplete="off" placeholder="Código">
+      <button class="boton" id="abrir-puerta">Entrar</button>
+      <p class="puerta-error" hidden>Ese código no es. Revísalo.</p>
+    </div>
+  </div>
+  <script>(function(){
+    var puerta = document.querySelector(".puerta");
+    if (!document.documentElement.classList.contains("bloqueado")) { puerta.remove(); return; }
+    var input = document.getElementById("codigo-acceso");
+    var error = document.querySelector(".puerta-error");
+    function probar() {
+      if (input.value.trim().toUpperCase() === "TRM-4927-ZK") {
+        try { localStorage.setItem("tratum_codigo", "TRM-4927-ZK"); } catch (e) {}
+        document.documentElement.classList.remove("bloqueado");
+        puerta.remove();
+      } else { error.hidden = false; }
+    }
+    document.getElementById("abrir-puerta").addEventListener("click", probar);
+    input.addEventListener("keydown", function (e) { if (e.key === "Enter") probar(); });
+  })();</script>
+  
+  <header class="cabecera">
+    <div class="barra-superior">
+      <a class="marca" href="/">
+        <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#123c5f"/><rect x="12" y="12" width="20" height="20" fill="#f5b301"/><rect x="32" y="32" width="20" height="20" fill="#f5b301"/><rect x="32" y="12" width="20" height="20" fill="#1b2733"/><rect x="12" y="32" width="20" height="20" fill="#1b2733"/></svg>
+        <span>Tratum <small>Radar de licitaciones de transporte</small></span>
+      </a>
+      
+      
+    </div>
+    <nav>
+      <a href="/" >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H3l9-9 9 9h-2v8a1 1 0 0 1-1 1h-4v-6h-4v6H6a1 1 0 0 1-1-1z"/></svg>
+        <span>Hoy</span>
+      </a>
+      <a href="/abiertas" >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L4 14h6l-1 7 9-11h-6l1-7z"/></svg>
+        <span>Abiertas</span>
+      </a>
+      <a href="/renovaciones" >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M16 3v4M8 3v4M4 11h16"/></svg>
+        <span>Próximas</span>
+      </a>
+      <a href="/avisos" >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a5 5 0 0 1 5 5v3l2 3H5l2-3V8a5 5 0 0 1 5-5z"/><path d="M10 19a2 2 0 0 0 4 0"/></svg>
+        <span>Avisos</span>
+      </a>
+    </nav>
+  </header>
+  <main>
+    
+<article class="ficha acerca">
+  <h1>Quiénes somos</h1>
+  <p>Tratum nace de una conversación de familia. Un taxista con más de veinte años de parada
+     contaba que los contratos públicos de transporte de su zona — los traslados del juzgado,
+     las rutas escolares, los servicios de las mutuas — se los llevaban siempre empresas de fuera.
+     No porque fueran mejores: porque <strong>se enteraban a tiempo</strong> y él no.</p>
+  <p>Cada día se publican en España cientos de licitaciones de transporte. Están en webs oficiales,
+     pero mezcladas, en jerga administrativa y con plazos cortos. Tratum las vigila por ti,
+     las traduce a preguntas de taxista — <em>¿cuánto al mes? ¿cuándo cierra? ¿puedo con mi coche?</em> —
+     y te avisa de las que encajan contigo, incluidas las que <strong>van a salir</strong> porque
+     el contrato actual está a punto de vencer.</p>
+
+  <h2>De dónde salen los datos</h2>
+  <p>Toda la información procede de los <a href="https://contrataciondelestado.es" target="_blank" rel="noopener">datos
+     abiertos de la Plataforma de Contratación del Sector Público</a> (Ministerio de Hacienda),
+     que agrupa las licitaciones del Estado, comunidades autónomas y ayuntamientos.
+     Se actualiza cada mañana. Las estimaciones (importe al mes, vehículos necesarios,
+     fechas de renovación) las calcula Tratum y se marcan siempre como aproximadas.</p>
+  <p><strong>Importante:</strong> Tratum resume y orienta; el documento con valor legal es siempre
+     el pliego oficial de cada expediente. Compruébalo antes de presentar una oferta.</p>
+
+  <h2 id="legal">Aviso legal y privacidad</h2>
+  <p>Tratum es un servicio de información elaborado a partir de datos públicos reutilizables
+     (Ley 37/2007 y condiciones de reutilización de la PLACSP). No es un servicio de asesoría
+     jurídica ni participa en los procedimientos de contratación.</p>
+  <p>Esta web no usa cookies. Para saber cuántas personas nos visitan usamos
+     <a href="https://www.goatcounter.com" target="_blank" rel="noopener">GoatCounter</a>,
+     un contador anónimo que no usa cookies ni identifica a nadie.
+     Si nos escribes por correo, tu dirección se usa solo para responderte.</p>
+
+  <h2>Contacto</h2>
+  <p>¿Dudas, ideas, un contrato que no aparece? Escríbenos:
+     <a href="mailto:hola@tratum.es">hola@tratum.es</a></p>
+</article>
+
+  </main>
+  <footer>
+    <p>Datos oficiales de la <a href="https://contrataciondelestado.es" target="_blank" rel="noopener">Plataforma
+       de Contratación del Sector Público</a>, actualizados cada mañana.</p>
+    <p>Tratum resume; el documento que vale es el pliego oficial. Compruébalo siempre antes de ofertar.</p>
+    <p><a href="/acerca">Quiénes somos</a> · <a href="/acerca#legal">Aviso legal y privacidad</a> ·
+       <a href="mailto:hola@tratum.es">hola@tratum.es</a></p>
+  </footer>
+  
+  <script src="/static/filtro.js?v=1786004615" defer></script>
+  <script src="/static/analitica.js?v=1786004615" defer></script>
+  <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(function(){});}</script>
+</body>
+</html>
